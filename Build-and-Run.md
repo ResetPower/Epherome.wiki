@@ -57,7 +57,7 @@ Want to build productions to test? Here's some notice:
 
   For example, the former version name is `3.2.6`, modify it to `3.2.6-edition.123456`
   > This is for avoiding mixing up 😨
-- Don't distribute your production please!!!
+- Don't distribute the production, please!!! If you must, fork this repository, make your edition open source
 
 OK Let's start! 📀
 
