@@ -56,6 +56,8 @@ Want to build productions to test? Here's some notice:
 - Use different version names (Modify version name in `package.json`)
 
   For example, the former version name is `3.2.6`, modify it to `3.2.6-edition.123456`
+  > You must follow the [semver](https://semver.org/)
+  >
   > This is for avoiding mixing up 😨
 - Don't distribute the production, please!!! If you must, fork this repository, make your edition open source
 
