@@ -1,33 +1,37 @@
 Thanks for your will to contribute to Epherome!
 
-This article is for introducing what the basic workflow of Epherome is.
+This article is for introducing the basic workflow of Epherome.
 
 ## Basic Workflow
 
 - Fork this repository and clone it.
 
-- Write code and(or) do your changes.
+- Write code and (or) do your changes.
 
-- Run check scripts to ensure your changes is compliant:
+- To ensure your changes are compliant, just run
   ```shell
     npm run lint
+    npm run prettier
   ```
-  This command will do an ESLint check, TypeScript check, Rust Cargo check, prettify your code, and so on...
+  This will do an ESLint check, TypeScript check, prettify your code, and so on...
+
 - Add your changes to git
 
-  Basically `git add .`
+  Just run `git add .`
+
 - Commit your changes to git
 
-  Basically `git commit `
+  Just run `git commit `
 
   Please follow the [commit message guide](#commit-message-guide)
+
 - Push your changes to your repository
 - Send a pull request
 
 ## Commit Message Guide
 A basic commit message should be `type(scope): description`.
 
-a `type` including:
+A `type` including:
 - feat: New features 🚀
 - fix: Fix some scary bugs 😨
 - docs: Update documents 📃
