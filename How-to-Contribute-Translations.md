@@ -1,0 +1,95 @@
+This article is in order to tell you how to contribute translations to Epherome.
+
+Thanks to all the nice contributors, including you, the reader of this clumsy article.
+
+## Basic Knowledge Requirements
+
+- TypeScript React (Very basic so that you can make your first step)
+- Git
+
+## 📙 In UI Code
+
+UI code are everywhere in the source code, not exactly, most of them are in the folder `/src/eph/views`.
+
+You just find the position in the code of the text you are going to internationalize.
+
+For a simple example, you are going to internationalize the `New Player` text in the server control page.
+
+> This is _de facto_ a too bad example. But I won't tell you why.
+
+Imagine the UI code is a lovely tiny cat, she is lying in the `/src/eph/views/ServerControlPage.tsx`, we just open it, and then we can see... 
+~~a huge piece of shit mountain, how can a lovely cat sleep here!!!~~ so many codes...
+
+Then we find and find, find and find, then we sought
+
+```tsx
+<div
+  onClick={() => setCreating(true)}
+  className={`rcs-hover flex items-center select-none cursor-pointer font-medium p-3 mb-3 ${
+    creating && "rcs-hover-active"
+  }`}
+>
+  <MdAdd /> New Server
+</div>
+```
+
+She is the lovely cat we are always finding!
+
+Then we just
+
+```diff
+- <MdAdd /> New Server
++ <MdAdd /> {t("newServer")}
+```
+
+Till here, you did a very good job! The TypeScript compiler may think it is wrong. Who cares! Just go to the next step and it will be seen correct by the compiler.
+
+## 📙 In Definition File
+
+### Add a Definition in English
+
+Go to `/src/eph/intl/en-us.ts`
+
+Then add a line to the variable `enUs.definition`, for example, we
+
+```diff
+const enUs = {
+  name: "en-us",
+  nativeName: "English",
+  definition: {
+    ...
+    "otherKey": "Other Text"
++   "newServer": "New Server"
+    "otherKey": "Other Text"
+    ...
+  }
+}
+```
+
+Just put the original text to the right and the key named with camelCase to the left.
+
+### Add a Definition in Your Target Language of Internationalization
+
+Find the language you are going to internationalize in the `src/eph/intl` folder, if there's not, start a new file.
+
+Then we do the same thing again, for example, in `src/eph/intl/la-lg.ts`
+
+> `la-lg` is not a valid language. I'm just giving a too bad _ad hoc_ example.
+
+```tsx
+const laLg = {
+  name: "la-lg",
+  nativeName: "μπλαμπλα", // the name of the language in the language
+  definition: {
+    ...
+    "otherKey": "μπλαμπλα"
+    "yourKey": "το κείμενο σου"
+    "otherKey": "μπλαμπλα"
+    ...
+  }
+}
+```
+
+## 🚀 Pull Request!
+
+Then wait for your approbation.
