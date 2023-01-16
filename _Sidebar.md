@@ -1,3 +1,0 @@
-- [Workflow](/ResetPower/Epherome/wiki/Workflow)
-- [Build and Run](/ResetPower/Epherome/wiki/Build-and-Run)
-- [How to Contribute Translations](/ResetPower/Epherome/wiki/How-to-Contribute-Translations)
