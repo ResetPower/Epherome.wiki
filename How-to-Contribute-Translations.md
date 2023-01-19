@@ -102,7 +102,7 @@ They mean to use the zeroth text received from function `t`.
 
 For example, in UI code, we `t("someKey", "someText")` where in the definition there is `"someKey": "1 + 1 = {0}"`, it will show `1 + 1 = someText` in the UI.
 
-### What about a Link?
+### 🔗 What about a Link?
 
 If you need to insert a link into the internationalized text, use a new kind of `t` function, which is `tLink`.
 
