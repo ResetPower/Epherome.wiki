@@ -4,7 +4,7 @@ Thanks to all the nice contributors, including you, the reader of this clumsy ar
 
 ## Basic Knowledge Requirements
 
-- TypeScript React (Very basic so that you can make your first step)
+- TypeScript React (very basic so that you can make your first step)
 - Git
 
 ## 📙 In UI Code
@@ -43,6 +43,8 @@ Then we just
 ```
 
 Till here, you did a very good job! The TypeScript compiler may think it is wrong. Who cares! Just go to the next step and it will be seen correct by the compiler.
+
+> To import the `t` function if this file didn't, add `import { t } from "eph/intl";` to the top of the file.
 
 ## 📙 In Definition File
 
@@ -92,6 +94,27 @@ const laLg = {
 }
 ```
 
+## 🛠 Deal with Templates!
+
+Do you know what does `{0}` mean in the language definition files?
+
+They mean to use the zeroth text received from function `t`.
+
+For example, in UI code, we `t("someKey", "someText")` where in the definition there is `"someKey": "1 + 1 = {0}"`, it will show `1 + 1 = someText` in the UI.
+
+### What about a Link?
+
+If you need to insert a link into the internationalized text, use a new kind of `t` function, which is `tLink`.
+
+Usage
+
+```diff
+-t("someKey", /*...???... whatShouldIdo*/);
++tLink("someKey", "https://epherome.com"); // ✅
+```
+
+> This function is lying in `eph/intl` too.
+
 ## ⛰️ In IntlStore
 
 If you created a new language. You should register it in the `/src/eph/intl/index.ts`.
@@ -113,6 +136,10 @@ export const intlStore = new IntlStore(
 ```
 
 Then you successfully created a new language available for Epherome!
+
+## ❌ Attention
+
+Prettify your code before committing, use `npm run prettier`, or if your editor has a corresponding Prettier plugin which is set up to auto prettify your code, that's very good.
 
 ## 🚀 Pull Request!
 
