@@ -92,7 +92,45 @@ const laLg = {
 }
 ```
 
+## ⛰️ In IntlStore
+
+If you created a new language. You should register it in the `/src/eph/intl/index.ts`.
+Otherwise, you **don't need to do that, please skip over this chapter**.
+
+```diff
++import laLg from "./la-lg";
+
+...codes...
+
+// the only instance of IntlStore
+export const intlStore = new IntlStore(
+- [enUs, jaJp, zhCn, ruRu],
++ [enUs, jaJp, zhCn, ruRu, laLg],
+  configStore.language
+);
+
+...codes...
+```
+
+Then you successfully created a new language available for Epherome!
+
 ## 🚀 Pull Request!
+
+### Commit Message
+
+Your commit message should obey the following pattern: `lang(la-lg): <action>`
+
+Change `la-lg` to the language code of your target language of internationalization.
+
+The **actions** including the following:
+- 📓 create: used when you created a file for a new language.
+- 🔧 edit: used when you corrected the mistakes of the current language definition.
+- 📙 complete: used when you increased some items to the current incomplete language definition.
+
+For example, if you created the language Greek, you say `lang(el-gr): create`,
+if you added some items to the incomplete Simplified Chinese language definition, you say `lang(zh-cn): complete`,
+
+### Other Rules
 
 - You need to merge all your changes into one commit. Unless you have contributed more than one language.
 - When your changes are not approved by the maintainer, use `git reset HEAD^` to back to the last commit and edit your contents adhere to the comments of the maintainer, then add `-f` to your `git push` command, it will prevent the number of new commits from increasing.
