@@ -110,10 +110,16 @@ Usage
 
 ```diff
 -t("someKey", /*...???... whatShouldIdo*/);
-+tLink("someKey", "https://epherome.com"); // ✅
++tLink("someKey", "https://epherome.com", "Our Official Site"); // ✅ This is only an example. The third argument can be omitted.
 ```
 
 > This function is lying in `eph/intl` too.
+
+### 😱 Restrictions of `tLink`
+
+Function `tLink` only supports one argument, which can be represented as `{0}`.
+
+For more detailed information, see directly the definition of the function.
 
 ## ⛰️ In IntlStore
 
