@@ -70,6 +70,8 @@ Just put the original text to the right and the key named with camelCase to the 
 
 ### Add a Definition in Your Target Language of Internationalization
 
+> If you want to translate Simpified Chinese text, it is recommended to read [The Chinese Copywriting Guidelines](https://github.com/sparanoid/chinese-copywriting-guidelines)
+
 Find the language you are going to internationalize in the `src/eph/intl` folder, if there's not, start a new file.
 
 Then we do the same thing again, for example, in `src/eph/intl/la-lg.ts`
@@ -92,4 +94,7 @@ const laLg = {
 
 ## 🚀 Pull Request!
 
-Then wait for your approbation.
+- You need to merge all your changes into one commit. Unless you have contributed more than one language.
+- When your changes are not approved by the maintainer, use `git reset HEAD^` to back to the last commit and edit your contents adhere to the comments of the maintainer, then add `-f` to your `git push` command, it will prevent the number of new commits from increasing.
+
+Then wait for your approval.
