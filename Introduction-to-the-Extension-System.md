@@ -5,6 +5,10 @@ This is a useless feature now. But who cares!
 From learning this, you will have a lot of fun with developing some humorous Epheromium extensions.
 
 > **Epheromium** is the *ad hoc* adjective form for Epherome.
+>
+> JSON 5 is now available in extension development.
+>
+> This article describes the feature of the extension system after Epherome 0.7.3.
 
 # 🥰 Getting Started
 
@@ -64,7 +68,7 @@ Define a structure. Such commands must have a key `define`. You write decorators
 > Spaces are **NOT ALLOWED** in names of structures.
 
 For example
-```json
+```json5
 [
   {
     "define": "public mut var i",
@@ -80,6 +84,11 @@ For example
 ### invoke
 
 Invoke a function.
+
+For example
+```json
+
+```
 
 > To be continued.
 
