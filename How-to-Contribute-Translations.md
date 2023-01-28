@@ -44,7 +44,7 @@ Then we just
 
 Till here, you did a very good job! The TypeScript compiler may think it is wrong. Who cares! Just go to the next step and it will be seen correct by the compiler.
 
-> To import the `t` function if this file didn't, add `import { t } from "eph/intl";` to the top of the file.
+> To import the `t` function, add `import { t } from "eph/intl";` to the top of the file.
 
 ## 📙 In Definition File
 
